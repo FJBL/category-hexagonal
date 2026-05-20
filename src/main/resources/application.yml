@@ -1,0 +1,21 @@
+spring:
+  datasource:
+   url: jdbc:postgresql://${HOST_DB}:${PORT_DB}/${NAME_DB}
+   username: ${USER_DB}
+   password: ${PSSWORD_DB}
+   driver-class-name: org.postgresql.Driver
+   oracleucp:
+     max-pool-size: 12
+  jpa:
+   properties:
+    hibernate:
+      dialect: org.hibernate.dialect.PostgreSQLDialect
+      jdbc:
+        lob:
+          non_contextual_creation: true
+  defer-datasource-initialization: true
+  hibernate:
+    ddl-auto: none
+  show-sql: true
+  application:
+   name: api-service-categoria
